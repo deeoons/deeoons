@@ -2,7 +2,7 @@
   will block if you're gonna be weird
 <p align="center">
   <a href="https://x.com/deeoonss">twitter</a>
-  <a href="https://dionsie.straw.page/">straw.page</a>
+  <a href="https://goritrance.straw.page/">straw.page</a>
   <a href="https://guns.lol/dions">guns.lol</a>
   <a href="https://dee.atabook.org/">atabook</a>
 </p>

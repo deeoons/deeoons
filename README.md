@@ -17,4 +17,4 @@
 ⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂ ⠂⠄⠄⠂⠄ ‧</p>
 <p align="center">
 <p align="center">
-<img width="2458" height="1513" alt="dee" src="https://cdn.discordapp.com/attachments/1267919330599768245/1578685946537189397/15a366299986ec9213008dc514deb0ca.png?ex=6b15195c&is=6b13c7dc&hm=7a51022271d68e9f5bbe4e8b8fd679d58fd51d2799b5ba8203abb6aa277955b8&" />
+<img width="2458" height="1513" alt="dee" src="https://klipy.com/gifs/pissue-what-seems-to-be-the-pissue-officer" />

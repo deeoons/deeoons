@@ -1,5 +1,5 @@
 <p align="center">
-  will block if you're gonna be weird
+  if you have a problem w me just tell me like damn
 <p align="center">
   <a href="https://x.com/deeoonss">twitter</a>
   <a href="https://goritrance.straw.page/">straw.page</a>
@@ -17,4 +17,4 @@
 ⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂ ⠂⠄⠄⠂⠄ ‧</p>
 <p align="center">
 <p align="center">
-<img width="2458" height="1513" alt="dee" src="https://media.discordapp.net/attachments/1267919330599768245/1578685946537189397/15a366299986ec9213008dc514deb0ca.png?ex=6b17bc5c&is=6b166adc&hm=b95a2f6df2d8914dbb63a518d72065c1b6657ba0ff4549fd4d29002b0dc29b77&format=webp&quality=lossless&width=768&height=546" />
+<img width="2458" height="1513" alt="me and rory" src="https://media.discordapp.net/attachments/1267919330599768245/1586712333198163968/image.jpg?ex=6b324c83&is=6b30fb03&hm=d76ed57d8cd8fcd24d84e5e4d2c8bec110b79bbdd2c022e936549e9510107890&format=webp" />

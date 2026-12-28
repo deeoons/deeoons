@@ -1,5 +1,5 @@
 <p align="center">
-  if you have a problem w me just tell me like damn
+  dni if 16- PLEASE (for why; check my strawpage i be)
 <p align="center">
   <a href="https://x.com/deeoonss">twitter</a>
   <a href="https://goritrance.straw.page/">straw.page</a>

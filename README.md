@@ -1,5 +1,5 @@
 <p align="center">
-  dni if 16- PLEASE (for why; check my strawpage i be)
+  dni if 16- PLEASE (for why; check my strawpage i beg)
 <p align="center">
   <a href="https://x.com/deeoonss">twitter</a>
   <a href="https://goritrance.straw.page/">straw.page</a>
